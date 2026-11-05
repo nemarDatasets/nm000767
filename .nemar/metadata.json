@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Bouchon, Camillia": {},
+    "Nazzi, Thierry": {},
+    "Gervain, Judit": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.1406984.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0140160",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000767",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000767",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "83.16 MB (25 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to blocks of trisyllabic CVCVCV words. The study examined hemispheric asymmetries in repetition enhancement and suppression effects, contrasting ABB (repetition) and ABC (non-repetition) blocks. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release of raw continuous-wave amplitude data, with block and word events derived from the marker column.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system (24 channels, two wavelengths, 760 and 850 nm), exported at 10 Hz. Infants heard 24 blocks per recording of six words each, in ABC or ABB structure. Events come from marker codes for word onsets and offsets. Source/detector indices are channel placeholders because no probe layout was released.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "newborn infants"
+    },
+    {
+      "term": "repetition enhancement"
+    },
+    {
+      "term": "repetition suppression"
+    },
+    {
+      "term": "hemispheric asymmetry"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "1e09a286c00dc415632cf1bce0f0a2400627f04166cb634e5bbb60dff526f98b"
+}
