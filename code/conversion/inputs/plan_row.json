@@ -1,0 +1,18 @@
+{
+ "id": "figshare_1406984",
+ "cid": "figshare:1406984",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "5.92",
+ "participants": "unknown",
+ "format": "generic:csv",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.11",
+ "n_files": "24",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/1406984",
+ "title": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain"
+}

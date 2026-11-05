@@ -1,0 +1,10 @@
+1.0.1
+  - sourcedata/ added: the original release files exactly as downloaded (4 files, 17,790,001 bytes; 20 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot 855021f909, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Name changed to "fNIRS of repetition enhancement and suppression in newborns (Bouchon et al. 2015)" (was "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain (fNIRS)").
+
+1.0.0
+  - Initial private NEMAR copy.

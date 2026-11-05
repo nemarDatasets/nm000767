@@ -1,0 +1,5 @@
+Licence of the original release (figshare:1406984) as stated by the source: CC-BY-4.0
+Licence URL: https://creativecommons.org/licenses/by/4.0/legalcode
+Licence statement source: DataCite rightsList
+Redistribution (census reading of the licence): open
+This private NEMAR copy of the original files was approved by Bruno Aristimunha (24 Oct 2026, private copy allowed). It is not a publication or redistribution of the release; obtain the data from the original repository.

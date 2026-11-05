@@ -1,0 +1,9 @@
+Paper: Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain
+DOI: https://doi.org/10.1371/journal.pone.0140160
+Journal / year: PLoS ONE 2015
+File: 10.1371_journal.pone.0140160.pdf (sha256 c07d439e944d6a971aeb9ba0e5f0ae679de25b40c16f75955e2677f3d3c009ca, 1362728 bytes)
+Downloaded from: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable (final URL https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable)
+Version: publishedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W2096194024 location https://doi.org/10.1371/journal.pone.0140160 field "license" = 'cc-by'; retrieved 2026-11-05T11:16:38Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

@@ -1,0 +1,1 @@
+OK 2026-11-05T07:04:05Z deno=0 nemar_validate=0 privacy=0 privacy_bin=0 matstr=0 datescan=0 edf_bad=0 readback=True fnirs_privacy=0

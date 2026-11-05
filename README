@@ -1,4 +1,4 @@
-# Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain (fNIRS)
+# fNIRS of repetition enhancement and suppression in newborns (Bouchon et al. 2015)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -62,3 +62,10 @@ Raw data for PONE-D-14-28355R1 This figshare file contains the raw data underlyi
 - word onset and offset marks are not paired into events with durations (both kept as rows).
 - 5 of 24 source files carry a 'modif' suffix (depositor-modified; the nature of the change is not stated); they are converted as released.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_1406984/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+- sourcedata/paper/10.1371_journal.pone.0140160.pdf: open-access PDF of the paper (CC-BY).
