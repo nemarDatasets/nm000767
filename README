@@ -1,0 +1,64 @@
+# Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Raw data for PONE-D-14-28355R1 This figshare file contains the raw data underlying the study in the manuscript entitled "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain" sumitted to PlosOne by Bouchon, Nazzi and Gervain. Please find enclosed NIRS*.csv [...]
+
+## Source
+
+- Repository: figshare (figshare:1406984)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.1406984.v2
+- URL: https://figshare.com/articles/dataset/Raw_data_for_PONE_D_14_28355R1/1406984
+- Authors (from the source dataset description; the repository account list differs): Bouchon, Camillia; Nazzi, Thierry; Gervain, Judit
+- Publication year: 2015
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1371/journal.pone.0140160 (Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain) [paper link (confirmed, reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 24 of 24 selected (table files in the release); subjects: 24; total duration: 5.919 h.
+- fNIRS recording files found by the census, by format: {'table': 24}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 24}. They stay available from the source repository.
+- All 24 csv files of the release are converted; the release holds no other files.
+- Tasks (BIDS task labels): abbabc.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1152}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 24 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "An additional 23 infants were tested, but their data were excluded due to the infant becoming awake or fussy and failing to complete the procedure (11) includin"
+- Paper text on age range (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Twenty-four full-term, healthy neonates (ranging in age from 1 to 3 days, mean age: 1.8 days;"
+- Paper text on mean age (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Twenty-four full-term, healthy neonates (ranging in age from 1 to 3 days, mean age: 1.8 days;"
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- NIRx NIRScout 816 recordings exported in a Hitachi ETG-style csv template: 40 header lines ending with 'Data', then a header row 'Probe1,CH1(760.0),CH1(850.0),...,CH24(850.0),Mark,Time,BodyMovement,RemovalMark,PreScan' and one row per sample. Columns CH<k>(<wavelength>) are raw light intensities (unit not stated) for 24 channels x 2 wavelengths. The Hitachi probe layout fields of the template (Mode 3x3, Wave[nm] 695,830, Age, Date) do not describe this NIRScout montage and are not used, so source/detector indices are the channel numbers.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 24 of 24 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 24 files); the Time column steps 0.1 s).
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 6912 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Events come from the Mark column. Per the figshare description, each word (CVCVCV stimulus) is marked twice, at its onset and at its offset, with the same code: ABC blocks: 4 = 1st word (block onset), 1 = words 2-5, 5 = 6th word (block end); ABB blocks: 6 = 1st word (block onset), 2 = words 2-5, 7 = 6th word (block end). trial_type is the raw Mark code; onset and offset marks are both kept as separate rows (duration n/a), so each word appears as two consecutive rows with the same code (24 blocks x 6 words x 2 marks = 288 rows per recording). Onsets are relative to the first data row, which the source Time column labels 0:00.1.
+
+## Known gaps
+
+- sampling: the export header states 0.1 s (10 Hz) and the Time column steps 0.1 s; the paper states acquisition at 10.417 Hz. The converted files use the exported 10 Hz.
+- no source/detector pairs or optode positions in the release (the Hitachi template's 3x3 layout is not the NIRScout montage): S<k>_D<k> = channel k; the paper states 4 sources and 5 detectors per hemisphere (8 sources, 10 detectors), so the optode counts in nirs.json (24/24) are channel placeholders.
+- intensity unit not stated.
+- the Hitachi template header fields (patient Age 'Xd', Date 2009-03, Wave[nm] 695,830) are placeholders and are not converted.
+- BodyMovement, RemovalMark and PreScan columns are not converted.
+- word onset and offset marks are not paired into events with durations (both kept as rows).
+- 5 of 24 source files carry a 'modif' suffix (depositor-modified; the nature of the change is not stated); they are converted as released.
+

@@ -1,0 +1,31 @@
+{
+  "Name": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain (fNIRS)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Bouchon, Camillia",
+    "Nazzi, Thierry",
+    "Gervain, Judit"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.1406984.v2",
+    "https://figshare.com/articles/dataset/Raw_data_for_PONE_D_14_28355R1/1406984",
+    "https://doi.org/10.1371/journal.pone.0140160"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "855021f909",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.6084/m9.figshare.1406984.v2",
+      "URL": "https://figshare.com/articles/dataset/Raw_data_for_PONE_D_14_28355R1/1406984"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0140160)."
+}

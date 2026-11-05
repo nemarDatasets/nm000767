@@ -1,0 +1,9 @@
+{
+  "TaskName": "abbabc",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 24,
+  "NIRSDetectorOptodeCount": 24,
+  "RecordingDuration": 873.5,
+  "RecordingType": "continuous"
+}
