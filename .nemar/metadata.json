@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of repetition enhancement and suppression in newborns (Bouchon et al. 2015)",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to sequences of trisyllabic nonsense words. The stimuli were designed to probe repetition enhancement and suppression effects, including hemispheric asymmetries, in the neonatal brain. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release accompanying Bouchon, Nazzi and Gervain (2015).",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system with 24 channels at two wavelengths, exported at 10 Hz. Blocks of six CVCVCV words with either an ABC (no repetition) or ABB (repetition) structure were presented, with word onset and offset marks stored as events. The paper states 4 sources and 5 detectors per hemisphere.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to trisyllabic nonsense words presented in repetition (ABB) and no-repetition (ABC) blocks. The study investigates hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. The data are a BIDS-NIRS (SNIRF) conversion of the original figshare release of raw continuous-wave intensity signals with stimulus event markers.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system, 24 channels at 2 wavelengths (760 and 850 nm), exported at 10 Hz, in newborns exposed to ABB and ABC blocks of CVCVCV words (24 blocks of 6 words per recording). Events were derived from the Mark column of the exported csv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -78,5 +78,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "e0331850bece6b0237a3f1d477712c7a6947280df14fd2855b2283a84b555e0a"
+  "source_hash": "b6b904fd44c5e9a2966d24ae96493576c12d2bb6585d3df402528934811a2a40"
 }
