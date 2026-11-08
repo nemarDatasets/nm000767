@@ -1,0 +1,320 @@
+{
+ "nm": "nm000767",
+ "written_utc": "2026-11-08T16:53:41Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000767",
+  "branch": "main",
+  "sha": "5c0ed1049d724f5a04d165688ab192974b7058f2",
+  "commit_date": "2026-11-05T18:01:42+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:24:32Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1371/journal.pone.0140160",
+  "title": "Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable",
+  "indexed_text": "text/nm000767__0.txt",
+  "kind": "paper",
+  "first_author": "Camillia Bouchon",
+  "year": 2015,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000767.txt",
+  "meta": "text/nm000767.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "data on Figshare doi 10.6084/m9.figshare.1406984",
+    "deposit": "ReferencesAndLinks https://doi.org/10.6084/m9.figshare.1406984.v2 and doi 10.1371/journal.pone.0140160",
+    "quote": "All data files underlying the findings described in the manuscript are fully available without restriction from the Figshare database",
+    "location": "page 1",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 1, paragraph 6 of text/nm000767__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "24 neonates analysed (23 more tested and excluded)",
+    "deposit": "24 sub-* folders, 24 recordings",
+    "quote": "Twenty-four full-term, healthy neonates (ranging in age from 1 to 3 days, mean age: 1.8 days",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 5, paragraph 31 of text/nm000767__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "ABB vs ABC repetition grammars (speech sequences)",
+    "deposit": "TaskName abbabc",
+    "quote": "the average of the two experimental conditions vs. baseline, ABB vs. baseline, ABC vs. baseline",
+    "location": "page 8",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 8, paragraph 44 of text/nm000767__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRScout 816 (NIRx), 760/850 nm, 10.417 Hz; 4 sources and 5 detectors per hemisphere, 24 channels",
+    "deposit": "10 Hz export, 760/850 nm, 24 channels (table export without probe layout)",
+    "quote": "Optical imaging was performed with an optical topography imager ( NIRScout 816, NIRx Medizintechnik GmbH, Berlin, Germany)",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Bouchon C, Nazzi T, Gervain J (PLOS ONE)",
+    "deposit": "Authors: Bouchon, Camillia; Nazzi, Thierry; Gervain, Judit"
+   },
+   {
+    "what": "dates",
+    "paper": "PLOS ONE October 2015",
+    "deposit": "Figshare 1406984 v2 (2015)"
+   }
+  ],
+  "note": "the release is a table export (10 Hz, channel = column); the paper's 10.417 Hz acquisition rate and the 8 sources / 10 detectors layout are not in the files"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "NIRx",
+    "quote": "Optical imaging was performed with an optical topography imager ( NIRScout 816, NIRx Medizintechnik GmbH, Berlin, Germany)",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "NIRScout 816",
+    "quote": "Optical imaging was performed with an optical topography imager ( NIRScout 816, NIRx Medizintechnik GmbH, Berlin, Germany)",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     760,
+     850
+    ],
+    "file": "sub-p001/nirs/sub-p001_task-abbabc_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     760,
+     850
+    ],
+    "quote": "with two wavelengths of 760 nm and 850 nm to record the NIRS signal at a 10.417 Hz sampling rate",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.0,
+    "file": "sub-p001/nirs/sub-p001_task-abbabc_nirs.json (SamplingFrequency; 1 distinct value(s) over 24 sidecars)"
+   },
+   "paper": {
+    "value": 10.417,
+    "quote": "with two wavelengths of 760 nm and 850 nm to record the NIRS signal at a 10.417 Hz sampling rate",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 24,
+    "file": "sub-p001/nirs/sub-p001_task-abbabc_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 24 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "The configuration of the 24 channels (12 per hemisphere) created with the 4 sources and 5 detectors per hemisphere is shown in Fig 2A.",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "4 sources per hemisphere"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 24,
+    "file": "sub-p001/nirs/sub-p001_task-abbabc_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 24 sidecars)"
+   },
+   "paper": {
+    "value": 10,
+    "quote": "The configuration of the 24 channels (12 per hemisphere) created with the 4 sources and 5 detectors per hemisphere is shown in Fig 2A.",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "5 detectors per hemisphere"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 24,
+    "file": "sub-p001/nirs/sub-p001_task-abbabc_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 24,
+    "quote": "The configuration of the 24 channels (12 per hemisphere) created with the 4 sources and 5 detectors per hemisphere is shown in Fig 2A.",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "To keep the optodes in place with a standard 3 cm separation, they were embedded in a cotton cap ( Easycap) of 36 cm diameter",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "cotton cap (Easycap), 36 cm diameter",
+    "quote": "To keep the optodes in place with a standard 3 cm separation, they were embedded in a cotton cap ( Easycap) of 36 cm diameter",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 6, paragraph 39 of text/nm000767__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "left and right temporal areas",
+     "left and right frontal areas",
+     "fronto-temporal areas (both hemispheres)"
+    ],
+    "quote": "in order to evaluate the responses in temporal areas (LH: channels 3, 6, 8, 11; RH: channels 17, 19, 22, 24) involved in auditory processing and in the frontal areas",
+    "location": "page 8",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 8, paragraph 45 of text/nm000767__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "bilateral probes; the paper warns the channel-to-ROI mapping is illustrative"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 24,
+    "file": "sub-* folders (24); participants.tsv rows 24"
+   },
+   "paper": {
+    "value": 24,
+    "quote": "Twenty-four full-term, healthy neonates (ranging in age from 1 to 3 days, mean age: 1.8 days || An additional 23 infants were tested, but their data were excluded",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 5, paragraph 31 of text/nm000767__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "24 included in the analyses (= release); 23 more tested and excluded (11 awake/fussy incl. 7 non-starters, 2 equipment failure, 10 insufficient data)"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 1.8,
+    "quote": "ranging in age from 1 to 3 days, mean age: 1.8 days",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 5, paragraph 31 of text/nm000767__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_range",
+   "deposit": null,
+   "paper": {
+    "value": [
+     1,
+     3
+    ],
+    "quote": "ranging in age from 1 to 3 days, mean age: 1.8 days",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 5, paragraph 31 of text/nm000767__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "days",
+    "quote": "ranging in age from 1 to 3 days, mean age: 1.8 days",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 5, paragraph 31 of text/nm000767__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "infants",
+    "quote": "Twenty-four full-term, healthy neonates",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 5, paragraph 31 of text/nm000767__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "full-term healthy newborns of French-speaking mothers"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "CERES (Comité d'Evaluation des Projets de Recherche en Santé)",
+   "quote": "The CERES (Comité d ’Evaluation des Projets de Recherche en Santé) has approved this study under the approval nr. 2011-13-2.",
+   "location": "page 5",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 5, paragraph 31 of text/nm000767__0.txt]"
+  },
+  "protocol_number": {
+   "value": "2011-13-2",
+   "quote": "has approved this study under the approval nr. 2011-13-2",
+   "location": "page 5",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 5, paragraph 31 of text/nm000767__0.txt]"
+  },
+  "consent": {
+   "value": "written informed consent from all parents",
+   "quote": "All parents of infants gave informed written consent prior to beginning the experiment.",
+   "location": "page 5",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0140160&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0140160; page 5, paragraph 31 of text/nm000767__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS of repetition enhancement and suppression in newborns (Bouchon et al. 2015)",
+  "parsed": {
+   "surname": "Bouchon",
+   "year": 2015
+  },
+  "document_first_author": "Camillia Bouchon",
+  "document_year": 2015,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "stated by the paper (facts-lane placement.holder)"
+ }
+}

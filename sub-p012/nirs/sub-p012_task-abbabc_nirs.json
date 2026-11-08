@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 24,
   "NIRSDetectorOptodeCount": 24,
   "RecordingDuration": 882.9,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRScout 816",
+  "CapManufacturer": "EasyCap"
 }

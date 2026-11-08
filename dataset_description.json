@@ -27,5 +27,9 @@
       "URL": "https://figshare.com/articles/dataset/Raw_data_for_PONE_D_14_28355R1/1406984"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0140160)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0140160).",
+  "EthicsApprovals": [
+    "The CERES (Comité d ’Evaluation des Projets de Recherche en Santé) has approved this study under the approval nr. 2011-13-2.",
+    "has approved this study under the approval nr. 2011-13-2"
+  ]
 }
