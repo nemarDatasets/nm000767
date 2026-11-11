@@ -8,7 +8,15 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "1": "ABC block, words 2-5",
+      "2": "ABB block, words 2-5",
+      "4": "ABC block, 1st word (block onset)",
+      "5": "ABC block, 6th and last word (block end)",
+      "6": "ABB block, 1st word (block onset)",
+      "7": "ABB block, 6th and last word (block end)"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

@@ -1,0 +1,76 @@
+{
+ "base": "402d7696b877aebcce381f2d73c96456071dbfc9",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "C": {
+   "base": "402d7696b877aebcce381f2d73c96456071dbfc9",
+   "json_sha256": "d66ab16039d373ba57c94514919151f97f92aaf3e06bb0ade81477d2f937cc58",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000767.json",
+   "ready_sha256": "b1326fc8968b684fb95a434c244b21656808aed795216de2b897933f1ce595b4"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 6,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "4",
+     "quote": "Importantly the stimulus type, ABB or ABC, is indicated in the column entitled \"Mark\", with a mark for the onset and the offset of each word, using the following code:",
+     "source": "https://api.figshare.com/v2/articles/1406984"
+    },
+    {
+     "code": "4",
+     "quote": "For ABC blocks: 4: onset of the 1st stimulus=block onset",
+     "source": "https://api.figshare.com/v2/articles/1406984"
+    },
+    {
+     "code": "1",
+     "quote": "1: onset of 2nd stimulus",
+     "source": "https://api.figshare.com/v2/articles/1406984"
+    },
+    {
+     "code": "5",
+     "quote": "5 onset of 6th and last stimulus",
+     "source": "https://api.figshare.com/v2/articles/1406984"
+    },
+    {
+     "code": "6",
+     "quote": "For ABB blocks: 6: onset of 1st stimulus=block onset,",
+     "source": "https://api.figshare.com/v2/articles/1406984"
+    },
+    {
+     "code": "2",
+     "quote": "2: onset of 2nd stimulus,",
+     "source": "https://api.figshare.com/v2/articles/1406984"
+    },
+    {
+     "code": "7",
+     "quote": "7: onset of 6th and last stimulus,",
+     "source": "https://api.figshare.com/v2/articles/1406984"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-abbabc_events.json"
+   ],
+   "n_levels": 6,
+   "payload_base": "402d7696b877aebcce381f2d73c96456071dbfc9",
+   "per_file": [
+    {
+     "codes_added": 6,
+     "file": "task-abbabc_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": []
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
