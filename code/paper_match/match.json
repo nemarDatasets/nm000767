@@ -306,7 +306,7 @@
   "mismatches": []
  },
  "_paperenrich": {
-  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "written_by": "enrichment pipeline (paper/report match)",
   "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
   "withheld_paths": [],
   "copy_licence": "CC-BY",
@@ -315,6 +315,6 @@
    "class": "none",
    "why": "no placement facts"
   },
-  "cap_rule": "stated by the paper (facts-lane placement.holder)"
+  "cap_rule": "stated by the paper (placement.holder)"
  }
 }

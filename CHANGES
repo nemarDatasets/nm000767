@@ -1,3 +1,6 @@
+1.0.4
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.3
   - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
   - 1 events.json file(s): Levels of the "trial_type" column added (6 code(s)); existing Levels kept.

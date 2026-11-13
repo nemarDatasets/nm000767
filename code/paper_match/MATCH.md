@@ -2,7 +2,7 @@
 
 - Paper: Camillia Bouchon (first author) (2015). Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain. PLoS ONE. https://doi.org/10.1371/journal.pone.0140160
 - Association: confirmed (data statement: data on Figshare doi 10.6084/m9.figshare.1406984 / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.1406984.v2 and doi 10.1371/jou [...]; N: 24 neonates analysed (23 more tested and excluded) / deposit 24 sub-* folders, 24 recordings; task: ABB vs ABC repetition grammars (speech sequences) / deposit TaskName abbabc; device: NIRScout 816 (NIRx), 760/850 nm, 10.417 Hz; 4 sources and 5 detectors per hemisphere, 24 channels / deposit 10 Hz export, 760/850 nm, 24 channels (table [...]; authors: Bouchon C, Nazzi T, Gervain J (PLOS ONE) / deposit Authors: Bouchon, Camillia; Nazzi, Thierry; Gervain, Judit).
-- Match made by the facts lane against commit 5c0ed1049d724f5a04d165688ab192974b7058f2; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 5c0ed1049d72 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
