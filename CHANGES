@@ -1,3 +1,8 @@
+1.0.5
+  - Name changed to "fNIRS of repetition enhancement and suppression to ABB and ABC speech sequences in newborns (Bouchon et al. 2015)" (was "fNIRS of repetition enhancement and suppression in newborns (Bouchon et al. 2015)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.4
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
