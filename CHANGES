@@ -1,3 +1,6 @@
+1.0.6
+  - Funding added: funders and grant numbers as printed in the associated paper (doi:10.1371/journal.pone.0140160)
+
 1.0.5
   - Name changed to "fNIRS of repetition enhancement and suppression to ABB and ABC speech sequences in newborns (Bouchon et al. 2015)" (was "fNIRS of repetition enhancement and suppression in newborns (Bouchon et al. 2015)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
