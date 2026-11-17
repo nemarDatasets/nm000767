@@ -1,3 +1,6 @@
+1.0.7
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.6
   - Funding added: funders and grant numbers as printed in the associated paper (doi:10.1371/journal.pone.0140160)
 
