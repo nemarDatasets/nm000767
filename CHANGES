@@ -1,3 +1,6 @@
+1.0.9
+  - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+
 1.0.8
   - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
