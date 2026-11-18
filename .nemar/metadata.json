@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of repetition enhancement and suppression to ABB and ABC speech sequences in newborns (Bouchon et al. 2015)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to speech sequences of trisyllabic nonsense words. The sequences had either an ABB structure (with an immediate repetition) or an ABC structure (without). The data support investigation of hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "fNIRS was acquired from newborns with a NIRx NIRScout system, 24 channels at two wavelengths, with the signal exported at 10 Hz. Stimuli were blocks of six CVCVCV words in ABB or ABC patterns, with event marks at word onset and offset. The release's raw intensity tables were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to speech sequences with ABB (repetition) and ABC (non-repetition) structure. The dataset supports investigation of hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with continuous-wave intensity data from 24 channels at two wavelengths.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout system, with 4 sources and 5 detectors per hemisphere, and exported as csv tables with 24 channels at two wavelengths (10 Hz export rate). Blocks of CVCVCV words followed either an ABB or an ABC pattern, with onset and offset event marks for each word. Data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,10 +22,10 @@
       "term": "speech perception"
     },
     {
-      "term": "repetition suppression"
+      "term": "repetition enhancement"
     },
     {
-      "term": "repetition enhancement"
+      "term": "repetition suppression"
     },
     {
       "term": "hemispheric asymmetry"
@@ -58,26 +58,6 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "sizes": [
-    "101 MB (30 files)"
-  ],
-  "formats": [
-    ".csv",
-    ".json",
-    ".md",
-    ".pdf",
-    ".png",
-    ".py",
-    ".sh",
-    ".snirf",
-    ".tsv",
-    ".txt"
-  ],
   "funding_references": [
     {
       "funder_name": "City of Paris (Programme `Emergence(s)')"
@@ -100,5 +80,25 @@
       "award_number": "ANR-10-LABX-0083"
     }
   ],
-  "source_hash": "4cd3ecde6bd099323908339ee7cad9e901bd77d649feac7c4972a0c624f1235c"
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "101 MB (30 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt"
+  ],
+  "source_hash": "b3c361d5f9fb1d29aa25c108d08240d952213b1096a0eb3f00ae9a2ec0786735"
 }
