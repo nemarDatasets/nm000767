@@ -40,7 +40,6 @@ Raw data for PONE-D-14-28355R1 This figshare file contains the raw data underlyi
 - NIRx NIRScout 816 recordings exported in a Hitachi ETG-style csv template: 40 header lines ending with 'Data', then a header row 'Probe1,CH1(760.0),CH1(850.0),...,CH24(850.0),Mark,Time,BodyMovement,RemovalMark,PreScan' and one row per sample. Columns CH<k>(<wavelength>) are raw light intensities (unit not stated) for 24 channels x 2 wavelengths. The Hitachi probe layout fields of the template (Mode 3x3, Wave[nm] 695,830, Age, Date) do not describe this NIRScout montage and are not used, so source/detector indices are the channel numbers.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 24 of 24 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 24 files); the Time column steps 0.1 s).
 
 ## Optode positions
@@ -87,3 +86,6 @@ Raw data for PONE-D-14-28355R1 This figshare file contains the raw data underlyi
 
 - Paper/report check, placement.n_sources: the paper states 8 (doi:10.1371/journal.pone.0140160, page 6, paragraph 39); the deposited data show 24 (match note: 4 sources per hemisphere). The data were kept as released (raw data are the reference).
 - Paper/report check, placement.n_detectors: the paper states 10 (doi:10.1371/journal.pone.0140160, page 6, paragraph 39); the deposited data show 24 (match note: 5 detectors per hemisphere). The data were kept as released (raw data are the reference).
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 24 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
