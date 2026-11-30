@@ -1,4 +1,4 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR copy
 
 ## figshare_1406984/: the original release, exactly as downloaded
 
@@ -19,7 +19,7 @@ Every original file was screened (archives and office files member by member, HD
 
 ## paper/
 
-- 10.1371_journal.pone.0140160.pdf: Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain (https://doi.org/10.1371/journal.pone.0140160), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
+- 10.1371_journal.pone.0140160.txt: plain text of Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain (https://doi.org/10.1371/journal.pone.0140160), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt. The PDF is not included in this copy.
 
 
 ## Changes in version 1.0.12 (2026-11-29)
