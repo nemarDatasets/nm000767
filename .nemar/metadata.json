@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to speech sequences with repetition-based structure (ABB) or without it (ABC). It was collected to investigate hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release, with continuous-wave intensity channels and block events.",
-  "methods_description": "Recordings were made with a NIRx NIRScout system (24 channels, two wavelengths) and exported as csv tables at 10 Hz. Neonates heard blocks of six CVCVCV words following either an ABB or ABC pattern. Event markers for word onset and offset were retained as separate rows.",
+  "title": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to speech sequences with ABB (adjacent repetition) and ABC (no repetition) structures. It was collected to examine hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release, with continuous-wave amplitude channels and block-level event markers.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout system (24 channels, 2 wavelengths, exported at 10 Hz) while sleeping newborns heard blocks of trisyllabic CVCVCV words in ABB or ABC patterns. Event markers encode the onset and offset of each word in 24 blocks per recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,18 +22,16 @@
       "term": "speech perception"
     },
     {
-      "term": "repetition enhancement"
+      "term": "repetition suppression"
     },
     {
-      "term": "repetition suppression"
+      "term": "repetition enhancement"
     },
     {
       "term": "hemispheric asymmetry"
     },
     {
-      "term": "Infant, Newborn",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
+      "term": "language acquisition"
     }
   ],
   "related_identifiers": [
@@ -71,13 +69,14 @@
       "award_title": "Programme Emergence(s)"
     },
     {
-      "funder_name": "HFSP",
+      "funder_name": "Human Frontier Science Program",
       "award_number": "RGY0073/2014",
       "award_title": "Young Investigator Grant"
     },
     {
-      "funder_name": "Labex EFL",
-      "award_number": "ANR-10-LABX-0083"
+      "funder_name": "Agence Nationale de la Recherche",
+      "award_number": "ANR-10-LABX-0083",
+      "award_title": "Labex EFL"
     }
   ],
   "resource_type_general": "Dataset",
@@ -86,14 +85,12 @@
     "nirs"
   ],
   "sizes": [
-    "116 MB (34 files)"
+    "185 MB (54 files)"
   ],
   "formats": [
     ".csv",
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -101,5 +98,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "122dc451c5d9754a4217a1cc33c731512e0365153b685781b6552dc23351323f"
+  "source_hash": "956cf305b573f5cac1b28a53ef59cb4d95b0c486b4fe35aa53fe8ce5dc3c2c5c"
 }
