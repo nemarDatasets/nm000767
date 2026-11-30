@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to speech sequences with ABB (adjacent repetition) and ABC (no repetition) structures. It was collected to examine hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release, with continuous-wave amplitude channels and block-level event markers.",
-  "methods_description": "Recordings were acquired with a NIRx NIRScout system (24 channels, 2 wavelengths, exported at 10 Hz) while sleeping newborns heard blocks of trisyllabic CVCVCV words in ABB or ABC patterns. Event markers encode the onset and offset of each word in 24 blocks per recording.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to trisyllabic speech sequences with repetition structure (ABB) or without it (ABC). The data were collected to study hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release, with block-wise event markers for each word.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRScout system at two wavelengths (760 and 850 nm) over 24 channels, with 4 sources and 5 detectors per hemisphere. Newborns heard blocks of ABB and ABC speech sequences made of CVCVCV words. Each word was marked at its onset and offset. The export was sampled at 10 Hz, and the paper states 10.417 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,7 +31,9 @@
       "term": "hemispheric asymmetry"
     },
     {
-      "term": "language acquisition"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -74,9 +76,8 @@
       "award_title": "Young Investigator Grant"
     },
     {
-      "funder_name": "Agence Nationale de la Recherche",
-      "award_number": "ANR-10-LABX-0083",
-      "award_title": "Labex EFL"
+      "funder_name": "Labex EFL",
+      "award_number": "ANR-10-LABX-0083"
     }
   ],
   "resource_type_general": "Dataset",
