@@ -1,3 +1,10 @@
+1.0.12 2026-11-29
+  - Name set to the upstream title "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain" (it was "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain (fNIRS)").
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.1371_journal.pone.0140160.pdf).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.

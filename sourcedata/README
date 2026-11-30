@@ -21,3 +21,7 @@ Every original file was screened (archives and office files member by member, HD
 
 - 10.1371_journal.pone.0140160.pdf: Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain (https://doi.org/10.1371/journal.pone.0140160), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
 
+
+## Changes in version 1.0.12 (2026-11-29)
+
+Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.12 for the list. The upstream record (SourceDatasets) still holds the original files.

@@ -1,5 +1,5 @@
 {
-  "Name": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain (fNIRS)",
+  "Name": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -38,5 +38,5 @@
     "HFSP Young Investigator Grant (nr. RGY0073/2014)",
     "Labex EFL (ANR-10-LABX-0083)"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }
