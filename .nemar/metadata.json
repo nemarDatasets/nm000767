@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to trisyllabic speech sequences with repetition structure (ABB) or without it (ABC). The data were collected to study hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release, with block-wise event markers for each word.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRScout system at two wavelengths (760 and 850 nm) over 24 channels, with 4 sources and 5 detectors per hemisphere. Newborns heard blocks of ABB and ABC speech sequences made of CVCVCV words. Each word was marked at its onset and offset. The export was sampled at 10 Hz, and the paper states 10.417 Hz.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to speech sequences. The sequences followed ABB (repetition) and ABC (no repetition) structures, which were used to examine repetition enhancement and suppression effects and their hemispheric asymmetries. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release accompanying Bouchon, Nazzi and Gervain (2015).",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout system using 24 channels at two wavelengths, with 4 sources and 5 detectors per hemisphere. Newborns heard blocks of CVCVCV words in ABB and ABC sequences. Event markers encode block onset, words 2-5, and block end for each condition. The data were exported at 10 Hz as raw light intensities.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,18 +22,18 @@
       "term": "speech perception"
     },
     {
-      "term": "repetition suppression"
+      "term": "repetition enhancement"
     },
     {
-      "term": "repetition enhancement"
+      "term": "repetition suppression"
     },
     {
       "term": "hemispheric asymmetry"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Infant, Newborn",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
     }
   ],
   "related_identifiers": [
@@ -99,5 +99,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "956cf305b573f5cac1b28a53ef59cb4d95b0c486b4fe35aa53fe8ce5dc3c2c5c"
+  "source_hash": "819810a1aeaa1f38cd808d154d4ab606c60f3ee6a1a095a43285784ca1df3deb"
 }
