@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Raw data for PONE-D-14-28355R1 This figshare file contains the raw data underlying the study in the manuscript entitled "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain" sumitted to PlosOne by Bouchon, Nazzi and Gervain. Please find enclosed NIRS*.csv [...]
 
+
+## Citation and contact
+
+Bouchon, Camillia, Nazzi, Thierry, Gervain, Judit. "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain". https://figshare.com/articles/dataset/Raw_data_for_PONE_D_14_28355R1/1406984. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:1406984)
@@ -19,6 +24,17 @@ Raw data for PONE-D-14-28355R1 This figshare file contains the raw data underlyi
 - Publication year: 2015
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1371/journal.pone.0140160 (Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain) [paper link (confirmed, reverse;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The CERES (Comité d ’Evaluation des Projets de Recherche en Santé) has approved this study under the approval nr. 2011-13-2.; has approved this study under the approval nr. 2011-13-2.
+
+
+## At a glance
+
+- 24 participant(s); 24 SNIRF recording(s); task(s): abbabc; device (sidecar): NIRx NIRScout 816; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

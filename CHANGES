@@ -1,3 +1,10 @@
+1.0.15 2026-12-01
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-11-30
   - README, Conversion: the exported recordings are described as raw light intensity (SNIRF dataType 1, BIDS type NIRSCWAMPLITUDE in all 24 files), as the current files hold; the sentence that called them processed haemoglobin channels was removed.
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.

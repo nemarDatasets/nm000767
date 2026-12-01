@@ -23,7 +23,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.1406984.v2",
+      "DOI": "10.6084/m9.figshare.1406984.v2",
       "URL": "https://figshare.com/articles/dataset/Raw_data_for_PONE_D_14_28355R1/1406984"
     }
   ],
@@ -38,5 +38,5 @@
     "HFSP Young Investigator Grant (nr. RGY0073/2014)",
     "Labex EFL (ANR-10-LABX-0083)"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }
