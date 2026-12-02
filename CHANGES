@@ -1,3 +1,9 @@
+1.0.16 2026-12-02
+  - Privacy: removed sourcedata/subject_map.tsv, sourcedata/figshare_1406984/MANIFEST.tsv, and the 4 retained day-level dated CSV source files so neonatal BIDS labels are not linked to day-level dated source codes or filenames; verified figshare_1406984/EXCLUDED.tsv contains only opaque hashes.
+  - README and sourcedata/README: updated to reflect the omitted subject map, manifest, and raw CSV files; removed contradictory unconfirmed-licence caveat and confirmed CC-BY-4.0 matching Figshare v2 (doi:10.6084/m9.figshare.1406984.v2).
+  - No BIDS recording file changed.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-12-01
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.

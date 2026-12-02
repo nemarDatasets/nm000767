@@ -26,9 +26,9 @@ Bouchon, Camillia, Nazzi, Thierry, Gervain, Judit. "Hemispheric asymmetries in r
 - Associated paper: doi:10.1371/journal.pone.0140160 (Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain) [paper link (confirmed, reverse;title)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the CC-BY-4.0 licence stated on the pinned Figshare v2 source record, doi:10.6084/m9.figshare.1406984.v2).
 - Ethics approvals recorded in dataset_description.json: The CERES (Comité d ’Evaluation des Projets de Recherche en Santé) has approved this study under the approval nr. 2011-13-2.; has approved this study under the approval nr. 2011-13-2.
 
 
@@ -56,7 +56,7 @@ Bouchon, Camillia, Nazzi, Thierry, Gervain, Judit. "Hemispheric asymmetries in r
 
 - signal tables were written to SNIRF 1.1. The released columns are raw light intensities, and they became CW amplitude channels: SNIRF dataType 1 (continuous-wave amplitude) for all 48 channels of every file (24 channels x 2 wavelengths, 760 and 850 nm), BIDS channel type NIRSCWAMPLITUDE in channels.tsv; values are unchanged. The exported recordings are raw light intensity, not processed haemoglobin: the release holds no HbO/HbR values and none were computed here. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the Mark column became stim groups.
 - NIRx NIRScout 816 recordings exported in a Hitachi ETG-style csv template: 40 header lines ending with 'Data', then a header row 'Probe1,CH1(760.0),CH1(850.0),...,CH24(850.0),Mark,Time,BodyMovement,RemovalMark,PreScan' and one row per sample. Columns CH<k>(<wavelength>) are raw light intensities (unit not stated) for 24 channels x 2 wavelengths. The Hitachi probe layout fields of the template (Mode 3x3, Wave[nm] 695,830, Age, Date) do not describe this NIRScout montage and are not used, so source/detector indices are the channel numbers.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: day-level dated source codes are replaced by synthetic BIDS labels (`sub-p001`..`sub-p024`). The raw source-code crosswalk (`sourcedata/subject_map.tsv`) is omitted from this public release so neonatal BIDS labels are not linked to day-level dated source codes.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (file header 'Sampling Period[s],0.1' (all 24 files); the Time column steps 0.1 s).
 
@@ -82,7 +82,7 @@ Bouchon, Camillia, Nazzi, Thierry, Gervain, Judit. "Hemispheric asymmetries in r
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_1406984/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/: source provenance notes (`sourcedata/README`), source licence (`sourcedata/LICENCE-source.txt`), hash-only exclusion list (`sourcedata/figshare_1406984/EXCLUDED.tsv`), and plain text of the open-access paper (`sourcedata/paper/10.1371_journal.pone.0140160.txt`). All 24 raw CSV source files, `figshare_1406984/MANIFEST.tsv`, and `sourcedata/subject_map.tsv` are omitted so no day-level dated neonatal source codes or filenames are retained in this public release; the pinned Figshare v2 release (`doi:10.6084/m9.figshare.1406984.v2`) remains cited.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.

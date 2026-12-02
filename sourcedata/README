@@ -1,27 +1,25 @@
-# sourcedata of this NEMAR copy
+# sourcedata of this NEMAR deposit
 
-## figshare_1406984/: the original release, exactly as downloaded
+## figshare_1406984/: provenance and privacy omissions
 
 - Source: figshare figshare:1406984, DOI https://doi.org/10.6084/m9.figshare.1406984.v2, URL https://figshare.com/articles/dataset/Raw_data_for_PONE_D_14_28355R1/1406984
 - Title (repository metadata): Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain
-- Retrieved: 2026-11-03T21:19:18Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Retrieved: 2026-11-03T21:19:18Z by the fNIRS census downloader (files fetched from the repository API; repository MD5 checksums verified for all 24 original files at retrieval).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 4 of 24 original files (17,790,001 of 106,695,418 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: figshare_1406984/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 24}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 26 files) are not part of the release and are not included.
+- Files retained in `sourcedata/figshare_1406984/`: 0 of 24 original CSV files. Twenty original files were initially excluded by the privacy screen (`name_field`; listed only as opaque hashes in `figshare_1406984/EXCLUDED.tsv`). The remaining 4 original CSV files, `figshare_1406984/MANIFEST.tsv`, and `sourcedata/subject_map.tsv` were omitted in version 1.0.16 so neonatal BIDS labels (`sub-p001`..`sub-p024`) are not linked to day-level dated source codes or dated source filenames.
+- Download receipts (DONE, receipt.json, *.verified checksum files) are not part of the release and are not included.
 
 ## Privacy screen of the original files
 
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 20 files (88,905,417 bytes); reasons (files): {"name_field": 20}. List: figshare_1406984/EXCLUDED.tsv.
-- Dates and times: 4 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
+Every original file was screened prior to conversion. Matched direct-identifier text is never recorded.
+- `figshare_1406984/EXCLUDED.tsv` records only opaque hashes (`(name withheld: <hash>)`) for the 20 files withheld for `name_field`, with no dates or source filenames.
+- The 4 remaining raw CSV files (whose filenames carried day-level acquisition dates), `figshare_1406984/MANIFEST.tsv`, and `sourcedata/subject_map.tsv` are omitted from this public release. The converted BIDS SNIRF files carry no recording dates.
+- The BIDS validator does not read `sourcedata/`.
 
 ## paper/
 
-- 10.1371_journal.pone.0140160.txt: plain text of Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain (https://doi.org/10.1371/journal.pone.0140160), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt. The PDF is not included in this copy.
+- `10.1371_journal.pone.0140160.txt`: plain text of Hemispheric Asymmetries in Repetition Enhancement and Suppression Effects in the Newborn Brain (https://doi.org/10.1371/journal.pone.0140160), publishedVersion, licence CC-BY; licence statement and source in `paper/LICENSE.txt`. The PDF is not included in this copy.
 
+## Changes in version 1.0.16 (2026-12-02)
 
-## Changes in version 1.0.12 (2026-11-29)
-
-Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.12 for the list. The upstream record (SourceDatasets) still holds the original files.
+- Removed `sourcedata/subject_map.tsv`, `sourcedata/figshare_1406984/MANIFEST.tsv`, and the 4 retained day-level dated raw CSV source files so no dated neonatal crosswalks or filenames remain in the public release. The pinned Figshare v2 citation (`doi:10.6084/m9.figshare.1406984.v2`) and CC-BY-4.0 attribution are preserved.
