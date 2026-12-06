@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hemispheric asymmetries in repetition enhancement and suppression effects in the newborn brain",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns listening to speech sequences with ABB (repetition) and ABC (no repetition) structure. It was collected to study hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release, containing raw continuous-wave light intensity at 760 and 850 nm.",
-  "methods_description": "Recordings were made with a NIRx NIRScout 816 system (24 channels, 760 and 850 nm wavelengths) at a nominal 10 Hz sampling rate in neonates aged 1 to 3 days. Blocks of ABB and ABC trisyllabic speech sequences were presented, with event marks for the onset and offset of each word. Data were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 24 healthy full-term newborns (1-3 days old) listening to speech sequences with repetition structure (ABB) or no repetition (ABC). The study examines hemispheric asymmetries in repetition enhancement and suppression effects in the neonatal brain. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release, containing raw continuous-wave light intensity at 760 and 850 nm.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout 816 system, 24 channels at 2 wavelengths (760 and 850 nm), exported at 10 Hz. Newborns heard blocks of six CVCVCV words in ABB or ABC patterns. Event codes from the Mark column mark word onsets and offsets for 24 blocks per recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,13 +19,13 @@
       "term": "newborn"
     },
     {
-      "term": "speech perception"
+      "term": "repetition suppression"
     },
     {
       "term": "repetition enhancement"
     },
     {
-      "term": "repetition suppression"
+      "term": "speech perception"
     },
     {
       "term": "hemispheric asymmetry"
@@ -71,9 +71,9 @@
       "award_title": "Programme Emergence(s)"
     },
     {
-      "funder_name": "HFSP",
+      "funder_name": "Human Frontier Science Program",
       "award_number": "RGY0073/2014",
-      "award_title": "Young Investigator Grant"
+      "award_title": "HFSP Young Investigator Grant"
     },
     {
       "funder_name": "Labex EFL",
@@ -98,5 +98,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0efee7afc617f81aa13d9c7de353436e3bf991e793c4c3c10b3d44d5760968f5"
+  "source_hash": "a8ba87e73ca781296061c35a20149bad0bfe876d61714344a3b669ca849c9256"
 }
